@@ -1,30 +1,37 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const SITE_URL = "https://brijesh-meshwa-wedding-invitation-x.vercel.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Brijesh & Meshwa — Wedding Invitation | 30 December 2027",
   description:
-    "Together with their families, Brijesh Patel & Meshwa Dalal invite you to celebrate their wedding on Thursday, 30th December 2027. View details and RSVP online.",
+    "Together with their families, Brijesh Patel & Meshwa Dalal invite you to celebrate their wedding on Thursday, 30th December 2027 in Gujarat, India. Tap to open the invitation and RSVP.",
   openGraph: {
-    title: "Brijesh Patel & Meshwa Dalal — 30th December 2027",
+    url: SITE_URL,
+    siteName: "Brijesh & Meshwa Wedding",
+    title: "Brijesh Patel & Meshwa Dalal — 30 December 2027",
     description:
-      "You are warmly invited to celebrate the royal wedding of Brijesh & Meshwa. Tap to open the invitation and RSVP.",
+      "Together with their families, we invite you to celebrate our wedding in Gujarat, India. Tap to open the royal invitation & RSVP.",
     type: "website",
+    locale: "en_IN",
     images: [
       {
-        url: "/images/hero-sunset.jpg",
-        width: 1408,
-        height: 768,
-        alt: "Brijesh Patel and Meshwa Dalal Wedding Invitation",
+        url: "/images/og-invite.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "Brijesh Patel and Meshwa Dalal Wedding Invitation — 30 December 2027",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Brijesh Patel & Meshwa Dalal — 30th December 2027",
+    title: "Brijesh Patel & Meshwa Dalal — 30 December 2027",
     description:
-      "With the blessings of our families, join us on Thursday, 30th December 2027. RSVP online.",
-    images: ["/images/hero-sunset.jpg"],
+      "Together with their families, join us on Thursday, 30th December 2027 in Gujarat, India. Tap to RSVP.",
+    images: ["/images/og-invite.jpg"],
   },
 };
 
