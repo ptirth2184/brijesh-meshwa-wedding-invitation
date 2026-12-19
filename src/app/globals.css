@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+:root {
+  --font-script: "Pinyon Script";
+  --font-serif: "Cormorant Garamond";
+  --font-display: "Cinzel";
+  --font-devanagari: "Noto Serif Devanagari";
+  --font-sans: "Plus Jakarta Sans";
+
+  --ivory: #fbf7ee;
+  --parchment: #f4ece0;
+  --champagne: #eee3d1;
+  --paper-white: #fffdf8;
+  --maroon: #5e2930;
+  --maroon-deep: #461c22;
+  --terracotta: #b5544d;
+  --terracotta-deep: #8f3e38;
+  --gold: #b89246;
+  --gold-soft: #d4b675;
+  --gold-line: rgba(184, 146, 70, 0.42);
+  --rose-blossom: #c96278;
+  --ink: #382f2c;
+  --ink-muted: #685b55;
+  --ink-soft: #85766e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--ivory);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: var(--font-serif), Georgia, serif;
+    background-color: var(--ivory);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(181, 84, 77, 0.18);
+    color: var(--maroon-deep);
+  }
+}
+
+/* Subtle handmade cotton paper grain overlay across ivory sections */
+.paper-grain {
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(rgba(130, 98, 62, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(184, 146, 70, 0.035) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.parchment-band {
+  background-color: var(--parchment);
+  background-image:
+    radial-gradient(rgba(130, 98, 62, 0.05) 1px, transparent 0);
+  background-size: 26px 26px;
+}
+
+.font-script {
+  font-family: var(--font-script), "Cormorant Garamond", cursive;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari), serif;
+}
+
+.font-ui {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Letterpress hairline double border card */
+.stationery-frame {
+  position: relative;
+  border: 1px solid rgba(184, 146, 70, 0.55);
+  background: rgba(255, 253, 248, 0.76);
+}
+
+.stationery-frame::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(184, 146, 70, 0.28);
+  pointer-events: none;
+}
+
+/* Scalloped white lace top edge for the envelope invitation card */
+.lace-edge {
+  position: relative;
+  background: var(--paper-white);
+  border: 1px solid rgba(184, 146, 70, 0.3);
+}
+
+.lace-edge::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background-image: radial-gradient(circle at 7px 7px, var(--paper-white) 5.5px, transparent 6px);
+  background-size: 14px 7px;
+  background-repeat: repeat-x;
+}
+
+/* Antique wax/brass button feel */
+.brass-seal {
+  background: radial-gradient(circle at 32% 28%, #ecd49d 0%, #c9a152 48%, #9b732d 100%);
+  box-shadow:
+    0 12px 30px rgba(42, 18, 15, 0.42),
+    inset 0 2px 3px rgba(255, 250, 232, 0.65),
+    inset 0 -3px 6px rgba(92, 62, 18, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
