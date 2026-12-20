@@ -38,7 +38,7 @@ export function EnvelopeInvitationSection() {
             <div className="w-full aspect-[4/5] overflow-hidden bg-[#f7f0e2]">
               <img
                 src={WEDDING.polaroidPhotoUrl}
-                alt="Brijesh and Meshwa"
+                alt="Brijesh and Meshva"
                 className="w-full h-full object-cover object-top sepia-[8%] contrast-[1.03]"
               />
             </div>
@@ -132,7 +132,7 @@ export function EnvelopeInvitationSection() {
           <div className="w-full aspect-[4/5] overflow-hidden bg-[#f7f0e2]">
             <img
               src={WEDDING.polaroidPhotoUrl}
-              alt="Brijesh and Meshwa"
+              alt="Brijesh and Meshva"
               className="w-full h-full object-cover object-top sepia-[8%] contrast-[1.03]"
             />
           </div>

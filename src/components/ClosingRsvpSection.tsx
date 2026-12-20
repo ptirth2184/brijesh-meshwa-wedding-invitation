@@ -18,7 +18,7 @@ interface SavedRsvp {
   submittedAt: string;
 }
 
-const STORAGE_KEY = "brijesh_meshwa_sunset_vows_rsvp";
+const STORAGE_KEY = "brijesh_meshva_sunset_vows_rsvp";
 const ALL_EVENT_IDS = WEDDING.events.map((e) => e.title);
 
 interface ClosingRsvpSectionProps {
@@ -458,7 +458,7 @@ export function ClosingRsvpSection({ onReplayDoors }: ClosingRsvpSectionProps) {
                     rows={2}
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    placeholder="Write a note for Brijesh & Meshwa..."
+                    placeholder="Write a note for Brijesh & Meshva..."
                     className="w-full border-b border-[#b89246]/65 bg-transparent px-1 py-2 font-serif-editorial text-lg text-[#382f2c] placeholder:text-[#9c8c82] focus:border-[#5e2930] focus:outline-none resize-none"
                   />
                 </div>
@@ -484,7 +484,7 @@ export function ClosingRsvpSection({ onReplayDoors }: ClosingRsvpSectionProps) {
           <div className="lg:hidden mt-10 flex justify-center">
             <img
               src="/images/couple-watercolor.png"
-              alt="Watercolor illustration of Brijesh and Meshwa"
+              alt="Watercolor illustration of Brijesh and Meshva"
               className="w-56 sm:w-64 opacity-95"
             />
           </div>

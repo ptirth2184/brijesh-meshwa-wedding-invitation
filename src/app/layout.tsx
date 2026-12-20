@@ -5,13 +5,13 @@ const SITE_URL = "https://brijesh-meshwa-wedding-invitation-x.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Brijesh & Meshwa — Wedding Invitation | 30 December 2027",
+  title: "Brijesh & Meshva — Wedding Invitation | 30 December 2027",
   description:
-    "Together with their families, Brijesh Patel & Meshwa Dalal invite you to celebrate their wedding on Thursday, 30th December 2027 in Gujarat, India. Tap to open the invitation and RSVP.",
+    "Together with their families, Brijesh Patel & Meshva Dalal invite you to celebrate their wedding on Thursday, 30th December 2027 in Gujarat, India. Tap to open the invitation and RSVP.",
   openGraph: {
     url: SITE_URL,
-    siteName: "Brijesh & Meshwa Wedding",
-    title: "Brijesh Patel & Meshwa Dalal — 30 December 2027",
+    siteName: "Brijesh & Meshva Wedding",
+    title: "Brijesh Patel & Meshva Dalal — 30 December 2027",
     description:
       "Together with their families, we invite you to celebrate our wedding in Gujarat, India. Tap to open the royal invitation & RSVP.",
     type: "website",
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/jpeg",
-        alt: "Brijesh Patel and Meshwa Dalal Wedding Invitation — 30 December 2027",
+        alt: "Brijesh Patel and Meshva Dalal Wedding Invitation — 30 December 2027",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Brijesh Patel & Meshwa Dalal — 30 December 2027",
+    title: "Brijesh Patel & Meshva Dalal — 30 December 2027",
     description:
       "Together with their families, join us on Thursday, 30th December 2027 in Gujarat, India. Tap to RSVP.",
     images: ["/images/og-invite.jpg"],

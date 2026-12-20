@@ -20,15 +20,15 @@ export function buildGoogleCalendarUrl(ev: CalendarEventInput): string {
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
 }
 
-export function downloadIcsFile(ev: CalendarEventInput, filename = "brijesh-meshwa-wedding.ics") {
+export function downloadIcsFile(ev: CalendarEventInput, filename = "brijesh-meshva-wedding.ics") {
   const dtStart = ev.allDay ? `DTSTART;VALUE=DATE:${ev.startDate}` : `DTSTART:${ev.startDate}`;
   const dtEnd = ev.allDay ? `DTEND;VALUE=DATE:${ev.endDate}` : `DTEND:${ev.endDate}`;
-  const uid = `brijesh-meshwa-${Date.now()}@wedding`;
+  const uid = `brijesh-meshva-${Date.now()}@wedding`;
 
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Brijesh & Meshwa Wedding//EN",
+    "PRODID:-//Brijesh & Meshva Wedding//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
